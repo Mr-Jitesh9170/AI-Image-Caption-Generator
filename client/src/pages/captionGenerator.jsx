@@ -30,8 +30,6 @@ const CaptionGenerator = () => {
         }
     };
 
-
-
     const fileChange = (fileData) => {
         setImageData({
             fileData: fileData.acceptedFiles[0]
@@ -41,7 +39,7 @@ const CaptionGenerator = () => {
         <HStack flexDirection={"column"} padding={"5"} gap={"10"}>
             <Heading fontWeight={"bold"} width={"full"} borderRadius={"2xl"} border={"1px solid grey"} textAlign={"center"} padding={"5"}>Ai-Image Caption Generator</Heading>
             <Stack width={"full"} flexDirection={"row"} justifyContent={"space-between"} alignItems={"center"} border={"1px solid blue"} p={"5"} rounded={"xl"} >
-                <Code animation="collapse-width 1s"  animationIterationCount={"infinite"} textStyle={"md"} variant="subtle">{isLoading ? "loading..." : imgCaption}</Code>
+                <Code textStyle={"md"} size={"xs"} p={"1"} variant="subtle">{isLoading ? "loading..." : imgCaption}</Code>
                 <Clipboard.Root value={imgCaption}>
                     <Clipboard.Trigger asChild>
                         <Button variant="surface" size="xs">
